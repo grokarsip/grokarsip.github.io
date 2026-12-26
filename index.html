@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MuseArchive</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Georgia, "Times New Roman", serif;
+    background: #f6f1e8;
+    color: #1b2a4a;
+  }
+  main {
+    width: min(560px, calc(100% - 32px));
+    margin: 0 auto;
+    padding: 48px 0 64px;
+  }
+  h1 {
+    margin: 0 0 8px;
+    font-size: 2rem;
+    letter-spacing: -0.02em;
+  }
+  p.lead {
+    margin: 0 0 28px;
+    font-family: system-ui, sans-serif;
+    color: #475569;
+    line-height: 1.5;
+  }
+  a.card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    background: #fff;
+    border: 1px solid #e7dcc8;
+    border-radius: 18px;
+    padding: 18px 18px 16px;
+    margin: 0 0 14px;
+    box-shadow: 0 8px 24px rgba(27, 42, 74, 0.06);
+  }
+  a.card strong {
+    display: block;
+    font-size: 1.2rem;
+    margin-bottom: 4px;
+  }
+  a.card span {
+    font-family: system-ui, sans-serif;
+    font-size: 0.95rem;
+    color: #64748b;
+  }
+  a.card.baihe { border-color: #f3c6d8; }
+  a.card.baihe strong { color: #9d174d; }
+</style>
+</head>
+<body>
+<main>
+  <h1>MuseArchive</h1>
+  <p class="lead">Pilih koleksi yang ingin dibuka.</p>
+  <a class="card" href="https://musearchive.github.io/perpustakaan/">
+    <strong>Daftar Pustaka Utama</strong>
+    <span>Koleksi perpustakaan dan rak bacaan</span>
+  </a>
+  <a class="card baihe" href="https://musearchive.github.io/baihe-arsip/">
+    <strong>Arsip Baihe</strong>
+    <span>Koleksi novel Baihe yang berdiri sendiri</span>
+  </a>
+</main>
+</body>
+</html>
